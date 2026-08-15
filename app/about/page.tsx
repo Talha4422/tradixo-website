@@ -12,10 +12,26 @@ export const metadata = buildMetadata({
 });
 
 const timeline = [
-  { year: "2016", title: "Founded in Barcelona", copy: "Started as a small trading desk sourcing surplus phone stock for local retailers." },
-  { year: "2018", title: "Opened our testing lab", copy: "Built an in-house diagnostics line to grade every device to a consistent standard." },
-  { year: "2021", title: "Expanded across the EU", copy: "Grew fulfilment to cover 27 countries with tracked, insured delivery." },
-  { year: "2024", title: "Return-stock programme", copy: "Launched dedicated intake for customer-return devices from major EU retailers." },
+  {
+    year: "2016",
+    title: "Founded in Barcelona",
+    copy: "Started as a small trading desk sourcing surplus phone stock for local retailers.",
+  },
+  {
+    year: "2018",
+    title: "Opened our testing lab",
+    copy: "Built an in-house diagnostics line to grade every device to a consistent standard.",
+  },
+  {
+    year: "2021",
+    title: "Expanded across the EU",
+    copy: "Grew fulfilment to cover 27 countries with tracked, insured delivery.",
+  },
+  {
+    year: "2024",
+    title: "Return-stock programme",
+    copy: "Launched dedicated intake for customer-return devices from major EU retailers.",
+  },
 ];
 
 const values = [
@@ -51,11 +67,10 @@ export default function AboutPage() {
             We make trustworthy technology accessible, at every price point.
           </h1>
           <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-muted">
-            {site.name} is a Barcelona-based
-            distributor of new, renewed and customer-return electronics. We buy in bulk from
-            manufacturers, carriers and retail return programmes, grade every device against a
-            documented standard, and ship it across Europe — to businesses, retailers and
-            individual customers alike.
+            {site.name} is a Barcelona-based distributor of new, renewed and customer-return
+            electronics. We buy in bulk from manufacturers, carriers and retail return programmes,
+            grade every device against a documented standard, and ship it across Europe — to
+            businesses, retailers and individual customers alike.
           </p>
         </div>
       </section>
@@ -132,8 +147,8 @@ export default function AboutPage() {
               Our warehouse and offices sit in Barcelona's tech district.
             </h2>
             <p className="mt-4 max-w-md text-[15px] leading-relaxed text-white/60">
-              Centrally located for fast intake from European suppliers and quick dispatch
-              to carriers covering the whole continent.
+              Centrally located for fast intake from European suppliers and quick dispatch to
+              carriers covering the whole continent.
             </p>
             <div className="mt-6 space-y-1 text-[15px] text-white/80">
               <p>{site.address.line1}</p>
